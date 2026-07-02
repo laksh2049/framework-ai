@@ -38,7 +38,6 @@ FrameworkAI transforms this workflow:
 - **🎨 Visual Kanban Board:** Clean, interactive 4-column layout with color-coded priorities
 - **⚡ Lightning Fast:** Powered by Groq's LPU infrastructure (10-20x faster than standard APIs)
 - **🔒 Privacy-First:** All processing happens client-side; no data stored
-- **💰 100% Free:** Built entirely on free-tier resources
 
 ---
 
